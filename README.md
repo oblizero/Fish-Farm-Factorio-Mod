@@ -1,10 +1,8 @@
-# Fish Farm — Factorio Mod
+# Fish Farm
 
 [![Factorio Mod Portal](https://img.shields.io/badge/Factorio_Mod_Portal-Fish_Farm-orange?logo=factorio)](https://mods.factorio.com/mod/fish-farm)
 
-A Factorio mod that adds a **10×8 industrial aquaculture facility** for automated raw fish breeding using water and electricity.
-
-**Mod Portal:** https://mods.factorio.com/mod/fish-farm
+Factorio 2.1 mod that adds a 10×8 building to breed raw fish using water and electricity.
 
 ## Screenshots
 
@@ -12,41 +10,21 @@ A Factorio mod that adds a **10×8 industrial aquaculture facility** for automat
 
 ![Fish Farm Screenshot 2](https://assets-mod.factorio.com/assets/15dd4e9e0cc11af5677b156c90767f0e493514b0.png)
 
-## Features & Stats
+## Stats
 
-- **Building (10×8):** Custom animated 24-frame spritesheet, shadows, 4 symmetric water pipe connections (2 North, 2 South), and custom working/idle sound effects.
-- **Power Consumption:** `330 kW`
-- **Module Slots:** `1`
-- **Internal Tank Capacity:** `24,000` fluid units
-- **Breeding Cycle:** Consumes **12,000 Water** over **60 seconds** to produce **6 Raw Fish**
-- **Localization:** English (`en`) and Brazilian Portuguese (`pt-BR`)
+- **Size:** 10×8 (4 water pipe connections)
+- **Power:** 330 kW
+- **Module slots:** 1
+- **Tank capacity:** 24,000 fluid
+- **Cycle:** 12,000 Water → 6 Raw Fish (60s)
+- **Recipe:** 100 Concrete, 25 Steel, 50 Pipe, 5 Engine unit, 10 Raw fish
+- **Tech:** Concrete + Chemical science pack (300 Red, 300 Green, 50 Blue)
+- **Languages:** English, Português (BR)
 
-### Building Construction Recipe
+## Install
 
-- `100×` Concrete
-- `25×` Steel plate
-- `50×` Pipe
-- `5×` Engine unit
-- `10×` Raw fish
-
-### Research: Aquaculture (`fish-breeding`)
-
-- **Prerequisites:** Concrete + Chemical science pack
-- **Total Science:** 300 Automation (Red), 300 Logistic (Green), 50 Chemical (Blue) science packs
-
-## Compatibility
-
-- **Factorio:** `2.1`
-- **Dependencies:** `base >= 2.0.0`
-
-## Installation
-
-Install directly in-game via the [Factorio Mod Portal](https://mods.factorio.com/mod/fish-farm), or manually:
-
-1. Download the mod zip from the [Mod Portal](https://mods.factorio.com/mod/fish-farm) (or package this repository as `fish-farm_<version>.zip` with the mod files inside a `fish-farm_<version>/` folder).
-2. Place it in your Factorio `mods` directory (`%APPDATA%\Factorio\mods` on Windows).
-3. Enable **Fish Farm** in the in-game Mods menu.
+Install from the [Factorio Mod Portal](https://mods.factorio.com/mod/fish-farm).
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+[MIT](LICENSE)
