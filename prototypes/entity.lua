@@ -4,13 +4,22 @@
 local icon_path = "__fish-farm__/graphics/icons/fish-farm-rework.png"
 local animation_layers = {
   {
-    filename = "__fish-farm__/graphics/entity/fish-farm-rework.png",
+    filename = "__fish-farm__/graphics/entity/fish-farm-basin-anim.png",
+    priority = "high",
+    width = 508,
+    height = 388,
+    frame_count = 72,
+    line_length = 9,
+    animation_speed = 0.40,
+    shift = {0, -0.375},
+    scale = 0.5
+  },
+  {
+    filename = "__fish-farm__/graphics/entity/fish-farm-shell.png",
     priority = "high",
     width = 768,
     height = 768,
-    frame_count = 24,
-    line_length = 6,
-    animation_speed = 0.15,
+    repeat_count = 72,
     shift = {0, 0.0},
     scale = 0.5
   },
@@ -19,9 +28,7 @@ local animation_layers = {
     priority = "high",
     width = 768,
     height = 768,
-    frame_count = 24,
-    line_length = 6,
-    animation_speed = 0.15,
+    repeat_count = 72,
     shift = {0, 0.0},
     scale = 0.5,
     draw_as_shadow = true
@@ -57,7 +64,7 @@ data:extend({
     },
     energy_usage = "330kW",
     module_slots = 1,
-    allowed_effects = {"consumption", "speed", "productivity", "pollution"},
+    allowed_effects = {"consumption", "speed", "pollution"},
 
     -- Efeito Sonoro Customizado (SFX de agua corrente, aeradores e motor eletrico)
     working_sound = {

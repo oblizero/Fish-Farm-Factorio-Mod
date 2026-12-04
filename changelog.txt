@@ -1,4 +1,14 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 04. 12. 2026
+  Features:
+    - Added Fish breeding productivity research (5 levels + infinite) exclusive to the Fish Farm.
+    - Added optional Space Exploration compatibility for productivity research science packs.
+  Graphics:
+    - Upgraded Fish Farm swimming fish and water animation (72-frame smooth loop).
+  Balancing:
+    - Disabled productivity modules in the Fish Farm building (productivity is now granted via research).
+---------------------------------------------------------------------------------------------------
 Version: 1.0.2
 Date: 23. 10. 2026
   Changes:

@@ -19,6 +19,7 @@ Factorio 2.1 mod that adds a 10×8 building to breed raw fish using water and el
 - **Cycle:** 12,000 Water → 6 Raw Fish (60s)
 - **Recipe:** 100 Concrete, 25 Steel, 50 Pipe, 5 Engine unit, 10 Raw fish
 - **Tech:** Concrete + Chemical science pack (300 Red, 300 Green, 50 Blue)
+- **Productivity Research:** +10% per level (5 levels + infinite), exclusive to Fish Farm (includes optional Space Exploration science pack support)
 - **Languages:** English, Português (BR)
 
 ## Install
