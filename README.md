@@ -8,11 +8,9 @@ A Factorio mod that adds a **10×8 industrial aquaculture facility** for automat
 
 ## Screenshots
 
-![Fish Farm Screenshot 1](https://assets-mod.factorio.com/assets/b69fcd1b39f0d9dc4129c70ebbf2b394d54deacf.png)
+![Fish Farm Screenshot 1](https://assets-mod.factorio.com/assets/89f7290562160fb1009c6e4839bb15cf82261793.png)
 
-![Fish Farm Screenshot 2](https://assets-mod.factorio.com/assets/89f7290562160fb1009c6e4839bb15cf82261793.png)
-
-![Fish Farm Screenshot 3](https://assets-mod.factorio.com/assets/15dd4e9e0cc11af5677b156c90767f0e493514b0.png)
+![Fish Farm Screenshot 2](https://assets-mod.factorio.com/assets/15dd4e9e0cc11af5677b156c90767f0e493514b0.png)
 
 ## Features & Stats
 
