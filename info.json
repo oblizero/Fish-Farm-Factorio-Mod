@@ -1,0 +1,11 @@
+{
+  "name": "fish-farm",
+  "version": "1.0.2",
+  "title": "Fish Farm",
+  "author": "Oblizero",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.0.0"
+  ],
+  "description": "Adiciona um grande tanque de piscicultura 10x8 para criacao e automacao de peixes consumindo agua e energia eletrica."
+}
