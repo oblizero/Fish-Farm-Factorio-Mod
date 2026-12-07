@@ -39,7 +39,7 @@ data:extend({
   -- Categoria exclusiva de receitas para a piscicultura
   {
     type = "recipe-category",
-    name = "fish-breeding"
+    name = "fish-farm-breeding"
   },
   -- Entidade assembling-machine
   {
@@ -55,7 +55,7 @@ data:extend({
     collision_box = {{-4.8, -3.8}, {4.8, 3.8}},
     selection_box = {{-5.0, -4.0}, {5.0, 4.0}},
     drawing_box_vertical_extension = 0.5,
-    crafting_categories = {"fish-breeding"},
+    crafting_categories = {"fish-farm-breeding"},
     crafting_speed = 1.0,
     energy_source = {
       type = "electric",

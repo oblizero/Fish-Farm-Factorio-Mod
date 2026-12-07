@@ -23,8 +23,8 @@ data:extend({
   -- 2. Receita de Fabricação / Criação de Peixes (dentro da máquina)
   {
     type = "recipe",
-    name = "fish-breeding",
-    categories = {"fish-breeding"},
+    name = "fish-farm-breeding",
+    categories = {"fish-farm-breeding"},
     energy_required = 60.0, -- Duração de 1 minuto (60 segundos)
     enabled = false, -- Desbloqueado via pesquisa Piscicultura
     icon = "__fish-farm__/graphics/icons/fish-farm-rework.png",

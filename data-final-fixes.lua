@@ -19,7 +19,7 @@ local t4 = data.raw.technology["fish-breeding-productivity-4"]
 local t5 = data.raw.technology["fish-breeding-productivity-5"]
 
 if t1 then
-  t1.prerequisites = {"fish-breeding"}
+  t1.prerequisites = {"fish-farm-aquaculture"}
   t1.unit = {
     count = 500,
     time = 60,

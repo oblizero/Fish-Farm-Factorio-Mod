@@ -4,7 +4,7 @@
 data:extend({
   {
     type = "technology",
-    name = "fish-breeding",
+    name = "fish-farm-aquaculture",
     icon = "__fish-farm__/graphics/technology/fish-breeding.png",
     icon_size = 256,
     icon_mipmaps = 4,
@@ -16,7 +16,7 @@ data:extend({
       },
       {
         type = "unlock-recipe",
-        recipe = "fish-breeding"
+        recipe = "fish-farm-breeding"
       }
     },
     unit = {
@@ -38,11 +38,11 @@ data:extend({
     effects = {
       {
         type = "change-recipe-productivity",
-        recipe = "fish-breeding",
+        recipe = "fish-farm-breeding",
         change = 0.1
       }
     },
-    prerequisites = {"fish-breeding"},
+    prerequisites = {"fish-farm-aquaculture"},
     unit = {
       count = 500,
       time = 60,
@@ -60,7 +60,7 @@ data:extend({
     effects = {
       {
         type = "change-recipe-productivity",
-        recipe = "fish-breeding",
+        recipe = "fish-farm-breeding",
         change = 0.1
       }
     },
@@ -83,7 +83,7 @@ data:extend({
     effects = {
       {
         type = "change-recipe-productivity",
-        recipe = "fish-breeding",
+        recipe = "fish-farm-breeding",
         change = 0.1
       }
     },
@@ -107,7 +107,7 @@ data:extend({
     effects = {
       {
         type = "change-recipe-productivity",
-        recipe = "fish-breeding",
+        recipe = "fish-farm-breeding",
         change = 0.1
       }
     },
@@ -132,7 +132,7 @@ data:extend({
     effects = {
       {
         type = "change-recipe-productivity",
-        recipe = "fish-breeding",
+        recipe = "fish-farm-breeding",
         change = 0.1
       }
     },

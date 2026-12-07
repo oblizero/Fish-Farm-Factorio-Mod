@@ -1,0 +1,8 @@
+{
+  "recipe": [
+    ["fish-breeding", "fish-farm-breeding"]
+  ],
+  "technology": [
+    ["fish-breeding", "fish-farm-aquaculture"]
+  ]
+}
